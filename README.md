@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou o Daniel 👋
 
-<!--
-**dvmarques/dvmarques** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product Owner e engenheiro de software na **Abril**, com mais de 20 anos de experiência em tecnologia. Lidero um time de desenvolvimento e continuo programando.
 
-Here are some ideas to get you started:
+## No dia a dia
+- Produtos de assinatura e plataformas digitais
+- **Stack:** Java e Spring Boot (principal), Node.js e Next.js, Oracle
+- Desenvolvimento com IA, com revisão, testes e CI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos pessoais open source
+- **[Admin Design System](https://github.com/dvmarques/admin-design-system)**: componentes React/Next.js para interfaces administrativas, com tokens CSS, tema claro/escuro e Storybook. [Demo](https://dvmarques.github.io/admin-design-system/) · [Storybook](https://dvmarques.github.io/admin-design-system/storybook/)
+- **[Riffando](https://github.com/dvmarques/riffando)**: aplicativo de aprendizado e prática de guitarra, com afinador, metrônomo e treinador inteligente.
+
+## Contato
+[LinkedIn](https://www.linkedin.com/in/daniel-vieira-marques/)
